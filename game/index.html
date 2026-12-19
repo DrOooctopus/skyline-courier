@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Courier — Archipelago Run</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1626;overflow:hidden;font-family:"Avenir Next","Segoe UI",system-ui,sans-serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 100% at 50% 0%,#1d3a5f 0%,#0b1626 70%)}
+  canvas{display:block;width:min(100vw,177.78vh);height:min(56.25vw,100vh);box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:crosshair}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Skyline Courier flight game"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
